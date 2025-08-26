@@ -1,0 +1,1 @@
+{{ $newsletter->contenu_text }}

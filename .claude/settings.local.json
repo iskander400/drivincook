@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rmdir:*)",
+      "Bash(mkdir:*)",
+      "Bash(rd:*)",
+      "Bash(rm:*)",
+      "Bash(php artisan:*)",
+      "Bash(php:*)"
+    ],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "acceptEdits"
+  }
+}
